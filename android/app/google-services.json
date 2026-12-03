@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "280028546132",
+    "project_id": "neww-7604d",
+    "storage_bucket": "neww-7604d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:280028546132:android:e8551a8f5bb520c03419c1",
+        "android_client_info": {
+          "package_name": "com.dairyauth.dairy_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGy2sNPjpNDXfkDFuwLcylsExnbirmBUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
